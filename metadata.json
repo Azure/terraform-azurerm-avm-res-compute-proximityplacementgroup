@@ -1,5 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/Azure/azure-verified-modules-tools/main/src/Avm.Authoring/Resources/Schemas/v1/avm-module-metadata.schema.json",
+  "moduleId": "avm-res-compute-proximityplacementgroup",
+  "repository": "Azure/terraform-azurerm-avm-res-compute-proximityplacementgroup",
   "moduleDisplayName": "Proximity Placement Group",
   "moduleDescription": "AVM Resource Module for Proximity Placement Group",
   "canonicalType": "Microsoft.Compute/proximityPlacementGroups",
